@@ -54,6 +54,6 @@ Modules 15–17 are built.
 |---|---|---|
 | 1–13 | Backend: auth, DB models, complaint APIs, agents (analysis, retrieval, reasoning, generation, authority, outcome prediction), coordinator, OCR, GraphRAG, history, evidence | ✅ Complete |
 | 14 | Frontend foundation: Vite/MUI scaffolding, auth, routing, Axios, theme, layout | ✅ Complete |
-| 15 | Business dashboards (Complaints, History, Predictions, Letters, Authority, Profile, Settings, Admin) | ⏳ Not started |
-| 16 | Knowledge Graph visualization (React Flow) | ⏳ Not started |
-| 17 | Analytics (charts) | ⏳ Not started |
+| 15 | Business dashboards (Complaints, History, Predictions, Letters, Authority, Profile, Settings, Admin) | ✅ Complete  |
+| 16 | Knowledge Graph visualization (React Flow) |  ✅ Complete  |
+| 17 | Analytics (charts) | ✅ Completed |
