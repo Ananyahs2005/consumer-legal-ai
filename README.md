@@ -57,3 +57,9 @@ Modules 15–17 are built.
 | 15 | Business dashboards (Complaints, History, Predictions, Letters, Authority, Profile, Settings, Admin) | ✅ Complete  |
 | 16 | Knowledge Graph visualization (React Flow) |  ✅ Complete  |
 | 17 | Analytics (charts) | ✅ Completed |
+
+
+## screenshots
+
+<img width="640" height="702" alt="image" src="https://github.com/user-attachments/assets/46124e84-c583-4bb9-925f-edb43fe5e06c" />
+
