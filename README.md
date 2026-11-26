@@ -62,4 +62,9 @@ Modules 15–17 are built.
 ## screenshots
 
 <img width="640" height="702" alt="image" src="https://github.com/user-attachments/assets/46124e84-c583-4bb9-925f-edb43fe5e06c" />
+<img width="1686" height="685" alt="image" src="https://github.com/user-attachments/assets/9b742529-f714-42df-8ac0-0da5bc44b5c1" />
+<img width="968" height="688" alt="image" src="https://github.com/user-attachments/assets/8e2e9f95-2e29-4b89-ab58-3cf676fc0ae3" />
+<img width="1205" height="688" alt="image" src="https://github.com/user-attachments/assets/6e01257c-6c28-4268-bbf8-dd66f90da63f" />
+
+
 
