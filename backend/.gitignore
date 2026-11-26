@@ -1,0 +1,34 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Database
+*.db
+*.sqlite3
+
+# FAISS index / data artifacts (keep the directory, ignore generated content)
+data/faiss_index/*
+!data/faiss_index/.gitkeep
+uploads/
+
+# ML training data / models (keep the directory, ignore generated content)
+data/ml_training/*
+!data/ml_training/.gitkeep
+data/ml_models/*
+!data/ml_models/.gitkeep
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

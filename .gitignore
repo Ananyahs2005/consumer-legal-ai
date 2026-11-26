@@ -1,0 +1,26 @@
+# Secrets
+.env
+**/.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Databases and private data
+*.db
+*.sqlite3
+backend/uploads/
+backend/data/
+backend/datasets/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Models and editor
+*.gguf
+*.bin
+.vscode/
